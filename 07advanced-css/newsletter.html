@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Kameya Dement">
+    <meta name="description" content="Discover Hawaii's Vibrant Ecosystems">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="heaina.css">
+
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <title>He Aina: He Aina</title>
+</head>
+
+<body>
+    <!--Start the page head -->
+    <header>
+        <div class="logo-container">
+            <img src="images/logo.png" alt="Main Logo for He Aina" class="logo-img">
+            <span class="logo-text">He Aina</span>
+        </div>
+    </header>
+
+    <!--Start the page navigation -->
+    <nav>
+        <ul>
+            <li><a href="index.html">He Aina</a></li>
+            <li><a href="groupings.html">Ecosystems</a></li>
+            <li><a href="exploreplants.html">Explore Plants</a></li>
+            <li class="active"><a href="newsletter.html">Newsletter</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+
+    </nav>
+    <!--Start the page content -->
+    <main>
+        <h1>Subscribe to Our Newsletter</h1>
+        <form method="get" class="myForm" action="mahalo.html">
+
+            <fieldset>
+                <legend>Personal Information</legend>
+                <label>First Name*<input type="text" name="fname" required></label>
+                <label>Last Name*<input type="text" name="lname" required></label>
+                <label>Phone Number<input type="tel" name="phone" required placeholder="(123) 456-7890"></label>
+                <label>Email*<input type="email" name="email" required></label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Which best describes you?</legend>
+                <label> 
+                    <input type="radio" name="role" value="volunteer" required>Hands-on Volunteer (Joining workdays and habitat restoration)
+                </label>
+                <label> 
+                    <input type="radio" name="role" value="researcher" required>Field Researcher or Practitioner (Working directly in conservation)
+                </label>
+                 <label> 
+                    <input type="radio" name="role" value="educator" required>Kumu (Educator and sharing knowledge about the 'āina)
+                </label>
+                <label> 
+                    <input type="radio" name="role" value="student" required>Haumāna (Student learning knowledge and skills to mālama the 'āina)
+                </label>
+                <label> 
+                    <input type="radio" name="role" value="advocate" required>Advocate & Supporter (Supporting policy, donations, and awareness)
+                </label>
+                <label> 
+                    <input type="radio" name="role" value="visitor" required>Visitor (Interested in learning about Hawai'i's ecosystems and conservation efforts)
+                </label>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Newsletter Preferences</legend>
+
+                <label>Frequency of Newsletter
+                    <select name="frequency">
+                        <option value="none">Please Select</option>
+                        <option value="weekly">Weekly</option>
+                        <option value="biweekly">Biweekly</option>
+                        <option value="monthly">Monthly</option>
+                    </select>
+                </label>
+
+                <legend>Topics of Interest</legend>
+                    <label><input type="checkbox" name="topics" value="chosen">Native Plants & Wildlife</label>
+                    <label><input type="checkbox" name="topics" value="chosen">Marine & Coastal Conservation</label>
+                    <label><input type="checkbox" name="topics" value="chosen">Invasive Species & Biosecurity</label>
+                    <label><input type="checkbox" name="topics" value="chosen"> Volunteer Opportunities</label>
+                    <label><input type="checkbox" name="topics" value="chosen">Cultural Stewardship</label>
+                    <label><input type="checkbox" name="topics" value="chosen">Conservation Policy</label>
+                    <label><input type="checkbox" name="topics" value="chosen">Community Engagement & Events</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Which island do you live on? or main island of interest?</legend>
+                <p>get event invites you can actually attend!</p>
+                <label><input type="checkbox" name="islands" value="Hawai'i">Hawai'i (Big Island)</label>
+                <label><input type="checkbox" name="islands" value="O'ahu">O'ahu</label>
+                <label><input type="checkbox" name="islands" value="Maui">Maui</label>
+                <label><input type="checkbox" name="islands" value="Kaua'i">Kaua'i</label>
+                <label><input type="checkbox" name="islands" value="Moloka'i">Moloka'i</label>
+                <label><input type="checkbox" name="islands" value="Lana'i">Lana'i</label>
+                <label><input type="checkbox" name="islands" value="Mainland">Mainland USA</label>
+                <label><input type="checkbox" name="islands" value="no preference">No Preference</label>  
+
+            </fieldset>
+
+            <label>Comments or Questions
+                <textarea name="comments" placeholder="Any additional comments or questions?"></textarea>
+
+            </label>
+
+
+            <input type="submit" value="Subscribe">
+        </form>
+    </main>
+
+    <!--Start the page footer -->
+    <footer>
+        <p>&copy; 2026 &bull; Kameya Dement &bull; Web Essentials</p>
+    </footer>
+
+
+
+</body>
+
+</html>
