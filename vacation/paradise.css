@@ -1,0 +1,377 @@
+
+/*prevent problems on different browsers*/
+* {box-sizing: border-box;}
+
+
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+}
+
+/*header stuff here*/
+header {
+    background-color: #fff;
+    padding: 1rem 10px;
+
+}
+
+header span {
+    color: #0477bf;
+    font-size: 1.6rem;
+    font-weight: 700;
+    padding: 10px;
+    position: relative;
+    top: -15px;
+}
+
+/*small acreen navigation*/
+@media only screen and (max-width: 800px) {
+    nav ul {
+        margin: 0;
+        padding: 0;
+    }
+
+    nav a {
+        display: block;
+        font-weight: 700;
+        text-align: center;
+        padding: .8rem;
+        color:#0477bf;
+        text-decoration: none;
+        border-bottom: solid 1px #bfbdba;
+        text-transform: uppercase;;
+    }
+
+    nav .active a {
+        background-color: #0477bf;
+        color: white;
+        background-image: linear-gradient(to bottom,#00a6db, #0477bf);
+    }
+    
+
+
+} /*end small screens*/
+
+
+/*LARGE screen navigation*/
+@media only screen and (min-width: 801px) {
+
+    nav {
+    background-color: #00a6db;
+    }
+
+nav ul {
+    margin: 0;
+    list-style-type: none;
+    padding: 0 10px;
+    display: flex;
+
+    }
+
+nav a {
+    display: block;
+    padding: .83rem 1rem;
+    text-decoration: none;
+    font-size: 1.1rem;
+    color: #0d3b7a;
+    font-weight: 700;
+    }
+
+nav li.active a {
+    background-color: #0b2f5c;
+    color: #00a6db;
+    }
+
+nav li a:hover {
+    color: white;
+    }
+    
+
+} /*end LARGE screens*/
+
+
+
+/*main stuff here*/
+main {
+    padding: 1rem 10px;
+}
+
+main h1 {
+    color: #ff613e;
+}
+
+main h2 {
+    color: #0477bf;
+    margin-bottom: .2rem;
+}
+
+main p {
+    margin: 0;
+    color: #0d3b7a;
+}
+
+
+main ul {
+    list-style-type: circle;
+}
+
+main ul li {
+    line-height: 125%;
+    margin-bottom: .5rem;
+    font-size: .9rem;
+    color: #0d3b7a;
+}
+
+main strong {
+    font-weight: 700;
+    color: #ff613e;
+}
+
+main em {
+    font-weight: 700;
+}
+
+.testimonial-list {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    gap: 24px;
+}
+.testimonial-list li {
+    background-color: #f0f0f0;
+    border: 4px solid #00a6db;
+    padding: 16px;
+    border-radius: 6px;
+    flex: 1;
+
+    blockquote {
+        margin: 0 0 10px 0;
+        font-style: italic;
+    }
+
+    figcaption {
+        font-weight: bold;
+        font-size: 0.9rem;
+        color: #ff613e;
+    }
+}
+
+main address {
+    font-style: normal;
+    background-color: #f0f0f0;
+    color:#0b2f5c;
+    padding: .5rem;
+    border-radius: 10px;
+    border: 2px solid #00a6db;
+    width: 300px;
+}
+
+main a {
+    color: #0d3b7a;
+}
+
+main a:hover {
+    color: #00deff;
+}
+
+/*package stuff here*/
+
+main .package {
+    flex: 1 1 300px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #bfbdba;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 1rem;
+    background-color: #f0f0f0;
+}
+
+main .package p {
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+main .package h2 {
+    color:#00a6db;
+    margin-top: 0;
+    border-bottom: 2px solid #00a6db;
+    padding-bottom: 8px;
+}
+
+main .package img {
+    width: 50%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    margin-bottom: 12px;
+    padding: 1rem 0 1rem 0;
+}
+
+main .package-cost {
+    margin-top: auto;
+    font-size: 1.2rem;
+    color:#0477bf;
+    border-top: 1px dashed #0477bf;
+    padding-top: 10px;
+    margin-bottom: 0;
+}
+
+main .package-intro {
+    margin-bottom: 2rem;
+}
+
+main .packages-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    align-items: stretch;
+}
+
+
+
+
+/*image stuff here*/
+
+.hero {
+    width: 100%;
+    height: auto;
+}
+
+figure.home {
+    margin: 4rem 0 0 10px;
+    width: 45%;
+    float: right;
+
+}
+
+figure.home img {
+    width: 100%;
+    height: auto;
+}
+
+figure.home figcaption {
+    text-align: center;
+    font-size: 0.75rem;
+    color: #0d3b7a;
+    margin-top: 0.1rem;
+}
+
+/*gallery stuff here*/
+
+div.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 20px;
+    justify-content: center;
+    
+}
+
+div.gallery figure {
+    margin: 0;
+    width: 300px;
+    border: 2px solid #0477bf;
+    border-radius: 8px;
+    padding: 10px;
+    background-color:#f0f0f0;
+    box-sizing: border-box;
+    overflow: hidden;
+
+}
+
+div.gallery figcaption {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #0d3b7a;
+    margin-top: 0.1rem;
+}
+
+div.gallery img {
+    width: 100%;
+    max-width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+
+}
+
+div.gallery img:hover {
+    box-shadow: 0px 0px 10px rgba(4,119,191,0.6);
+}
+
+
+/*form stuff here*/
+
+.myform fieldset {
+    border: 1px solid #00a6db;
+    border-radius: 3px;
+    margin-bottom: 1rem;
+}
+
+.myform legend {
+    color:#00a6db;
+    font-size: .8rem;
+    font-weight: 700;
+}
+
+.myform label {
+    margin: .5rem;
+    color: #0d3b7a;
+}
+
+.myform label, .myform select, .myform [type=text], .myform [type=tel], .myform [type=email], .myform textarea {
+    display: block;
+}
+
+.myform [type=text], .myform [type=tel], .myform [type=email], .myform select, .myform textarea {
+    border: solid 1px #bfbdba;
+    padding: .3rem;
+    width: 250px;
+    border-radius: .3rem;
+    font-family: "Poppins", sans-serif;
+}
+
+.myform textarea {
+    height: 6rem;
+}
+
+.myform :required {
+    background-color: rgba(0,166,219,0.1);
+}
+
+.myform [type=submit] {
+    background-color: #ff613e;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    margin: 1rem 0 0 1vw;
+}
+
+
+
+
+
+/*footer stuff here*/
+
+footer {
+    background-color: #00a6db;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    color: #0d3b7a;
+}
+
+header, nav, main, footer {
+    max-width: 64rem;
+    margin: 0 auto;
+}
+
